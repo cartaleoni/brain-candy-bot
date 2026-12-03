@@ -1,19 +1,37 @@
 [
   {
-    "title": "Intelligence is the Primitive. Applications are the Diffusion Layer.",
-    "link": "https://www.a16z.news/p/intelligence-is-the-primitive-applications",
-    "source": "a16z News",
-    "score": 0.6666666666666666,
-    "queued_at": "2026-08-25T16:22:32.599223",
-    "category": "Tech",
-    "content_type": "news"
+    "title": "A shallow dive into open-source chip design",
+    "link": "https://vitalik.eth.limo/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html",
+    "source": "Vitalik Buterin",
+    "score": 0.8571428571428571,
+    "queued_at": "2026-12-03T17:36:00.586936",
+    "category": "Crypto",
+    "content_type": "essay"
   },
   {
-    "title": "Faking a brand is easy. Making it stop is hard.",
-    "link": "https://www.a16z.news/p/faking-a-brand-is-easy",
+    "title": "The Ideal Parent Figure Protocol",
+    "link": "https://nintil.com/the-ideal-parent-figure-protocol/",
+    "source": "Nintil",
+    "score": 0.6666666666666666,
+    "queued_at": "2026-12-03T17:36:00.991068",
+    "category": "Progress",
+    "content_type": "essay"
+  },
+  {
+    "title": "Changes in my experience after 2 years of meditation practice",
+    "link": "https://nintil.com/meditation-changes/",
+    "source": "Nintil",
+    "score": 0.6666666666666666,
+    "queued_at": "2026-12-03T17:36:01.129224",
+    "category": "Progress",
+    "content_type": "essay"
+  },
+  {
+    "title": "Investing in Pangram",
+    "link": "https://www.a16z.news/p/investing-in-pangram",
     "source": "a16z News",
     "score": 0.6666666666666666,
-    "queued_at": "2026-08-26T16:41:14.433451",
+    "queued_at": "2026-12-03T17:36:01.206023",
     "category": "Tech",
     "content_type": "news"
   },
@@ -177,6 +195,51 @@
     "score": 0.5,
     "queued_at": "2026-08-26T16:41:14.063792",
     "category": "Discovered",
+    "content_type": "essay"
+  },
+  {
+    "title": "I do not worship anything in particular\u2026",
+    "link": "https://autotranslucence.wordpress.com/2026/12/02/i-do-not-worship-anything-in-particular/",
+    "source": "Autotranslucence",
+    "score": 0.5,
+    "queued_at": "2026-12-03T17:35:58.065740",
+    "category": "Philosophy",
+    "content_type": "essay"
+  },
+  {
+    "title": "Hurling out a baby",
+    "link": "https://autotranslucence.wordpress.com/2026/12/01/hurling-out-a-baby/",
+    "source": "Autotranslucence",
+    "score": 0.5,
+    "queued_at": "2026-12-03T17:35:58.386273",
+    "category": "Philosophy",
+    "content_type": "essay"
+  },
+  {
+    "title": "Four useful questions",
+    "link": "https://www.henrikkarlsson.xyz/p/four-useful-questions",
+    "source": "Henrik Karlsson",
+    "score": 0.5,
+    "queued_at": "2026-12-03T17:36:00.797950",
+    "category": "Ideas",
+    "content_type": "essay"
+  },
+  {
+    "title": "I did a meditation and it sort of changed my personality?!",
+    "link": "https://www.benkuhn.net/meditation/",
+    "source": "Ben Kuhn",
+    "score": 0.5,
+    "queued_at": "2026-12-03T17:36:00.856838",
+    "category": "Tech",
+    "content_type": "essay"
+  },
+  {
+    "title": "[V, MA] The more things change, the more they stay the same",
+    "link": "https://www.scuttleblurb.com/v-ma-81026/",
+    "source": "Scuttleblurb",
+    "score": 0.5,
+    "queued_at": "2026-12-03T17:36:02.040913",
+    "category": "Business",
     "content_type": "essay"
   }
 ]

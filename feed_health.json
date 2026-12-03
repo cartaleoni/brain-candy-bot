@@ -1,105 +1,105 @@
 {
   "https://thealgorithmicbridge.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:12.588520"
+    "last_failure": "2026-12-03T17:35:55.824886"
   },
   "https://www.citrini.xyz/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:18.940733"
+    "last_failure": "2026-12-03T17:35:42.956192"
   },
   "https://experimentalhistory.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:10.352434"
+    "last_failure": "2026-12-03T17:35:13.563369"
   },
   "https://sashachapin.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:04.598262"
+    "last_failure": "2026-12-03T17:35:13.917058"
   },
   "https://0xsmac.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:35.924903"
+    "last_failure": "2026-12-03T17:35:48.987019"
   },
   "https://ciechanow.ski/atom.xml": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://telah.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:46.142026"
+    "last_failure": "2026-12-03T17:35:18.833392"
   },
   "https://inchpin.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:30.647372"
+    "last_failure": "2026-12-03T17:35:33.601748"
   },
   "https://mattclifford.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:45.021444"
+    "last_failure": "2026-12-03T17:35:56.567993"
   },
   "https://dragonflyagony.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:29.438985"
+    "last_failure": "2026-12-03T17:35:06.428662"
   },
   "https://vitalik.eth.limo/feed.xml": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://pmillerd.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:10.248082"
+    "last_failure": "2026-12-03T17:35:37.449372"
   },
   "https://joncharbonneau.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:34.269735"
+    "last_failure": "2026-12-03T17:35:18.483313"
   },
   "https://www.fabricatedknowledge.com/feed": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://kylascanlon.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:38.409931"
+    "last_failure": "2026-12-03T17:35:15.385114"
   },
   "https://neuralhorizons.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:08.589623"
+    "last_failure": "2026-12-03T17:35:41.927192"
   },
   "https://applieddivinitystudies.com/feed/": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:32.698387"
+    "last_failure": "2026-12-03T17:35:51.137245"
   },
   "https://meaningness.com/rss": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:10.848391"
+    "last_failure": "2026-12-03T17:35:42.573024"
   },
   "https://beff.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:22.883803"
+    "last_failure": "2026-12-03T17:35:41.223823"
   },
   "https://mojo3324106.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:40.634838"
+    "last_failure": "2026-12-03T17:35:34.298261"
   },
   "https://oldcoinnewcoin.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:19.330898"
+    "last_failure": "2026-12-03T17:35:52.163618"
   },
   "https://www.notboring.co/feed": {
     "consecutive_failures": 0,
@@ -110,33 +110,33 @@
     "warned": false
   },
   "https://guzey.com/feed/": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:09.958885"
+    "last_failure": "2026-12-03T17:35:31.523039"
   },
   "https://members.delphidigital.io/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:06.619313"
+    "last_failure": "2026-12-03T17:35:39.606743"
   },
   "https://staysaasy.com/feed.xml": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://every.to/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:12.163884"
+    "last_failure": "2026-12-03T17:34:54.742708"
   },
   "https://mhdempsey.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:11.504154"
+    "last_failure": "2026-12-03T17:35:27.179058"
   },
   "https://jasminesun.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:05.051836"
+    "last_failure": "2026-12-03T17:35:30.956328"
   },
   "https://latent.space/feed": {
     "consecutive_failures": 0,
@@ -147,53 +147,54 @@
     "warned": false
   },
   "https://waitbutwhy.com/feed": {
-    "consecutive_failures": 0,
-    "warned": false
+    "consecutive_failures": 1,
+    "warned": false,
+    "last_failure": "2026-12-03T17:35:27.594685"
   },
   "https://ademluzrienspects.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:16.786568"
+    "last_failure": "2026-12-03T17:35:16.597234"
   },
   "https://astralcodexten.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:18.555146"
+    "last_failure": "2026-12-03T17:35:10.082256"
   },
   "https://dwarkeshpatel.com/feed/": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "warned": false,
     "last_failure": "2026-08-26T16:40:14.947007"
   },
   "https://0xkyle.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:16.411768"
+    "last_failure": "2026-12-03T17:35:45.399644"
   },
   "https://simonsarris.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:08.217676"
+    "last_failure": "2026-12-03T17:35:40.519977"
   },
   "https://thegradientpub.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:03.794450"
+    "last_failure": "2026-12-03T17:35:11.132028"
   },
   "https://visakanv.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:13.382424"
+    "last_failure": "2026-12-03T17:35:27.950668"
   },
   "https://reducibleerrors.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:45.392643"
+    "last_failure": "2026-12-03T17:35:04.154159"
   },
   "https://terminallydrifting.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:08.428910"
+    "last_failure": "2026-12-03T17:34:57.088844"
   },
   "https://strangeloopcanon.com/feed": {
     "consecutive_failures": 0,
@@ -201,39 +202,39 @@
     "last_failure": "2026-04-24T16:43:07.688896"
   },
   "https://generalist.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:06.250955"
+    "last_failure": "2026-12-03T17:35:07.383322"
   },
   "https://atomsvsbits.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:04.033501"
+    "last_failure": "2026-12-03T17:35:32.217847"
   },
   "https://gwern.net/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:03.663884"
+    "last_failure": "2026-12-03T17:35:30.253386"
   },
   "https://collabfund.com/blog/feed/": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:23.495668"
+    "last_failure": "2026-12-03T17:35:46.681072"
   },
   "https://robkhenderson.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:42.558790"
+    "last_failure": "2026-12-03T17:35:21.778410"
   },
   "https://thezvi.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:59.165941"
+    "last_failure": "2026-12-03T17:35:02.573009"
   },
   "https://bitsaboutmoney.com/feed/": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:40.253647"
+    "last_failure": "2026-12-03T17:35:29.271865"
   },
   "https://semianalysis.com/feed/": {
     "consecutive_failures": 0,
@@ -241,67 +242,67 @@
     "last_failure": "2026-03-26T16:52:20.740323"
   },
   "https://cobie.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:08.975229"
+    "last_failure": "2026-12-03T17:34:54.198494"
   },
   "https://devonzuegel.com/feed": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://scimitarcapital.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:04.991186"
+    "last_failure": "2026-12-03T17:35:47.033688"
   },
   "https://dirtroads.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:58.774664"
+    "last_failure": "2026-12-03T17:35:54.512985"
   },
   "https://dampedspring.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:24.263889"
+    "last_failure": "2026-12-03T17:35:56.916497"
   },
   "https://www.henrikkarlsson.xyz/feed": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://sidbharth.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:33.077333"
+    "last_failure": "2026-12-03T17:35:30.603275"
   },
   "https://noahpinion.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:12.995145"
+    "last_failure": "2026-12-03T17:35:37.049986"
   },
   "https://constructionphysics.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:19.713745"
+    "last_failure": "2026-12-03T17:35:41.572824"
   },
   "https://oneusefulthing.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:02.399552"
+    "last_failure": "2026-12-03T17:35:32.574469"
   },
   "https://treeofwoe.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:21.979690"
+    "last_failure": "2026-12-03T17:35:56.182210"
   },
   "https://a16zcrypto.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:01.689908"
+    "last_failure": "2026-12-03T17:35:23.357010"
   },
   "https://welf.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:25.859029"
+    "last_failure": "2026-12-03T17:35:48.015027"
   },
   "https://economics.mit.edu/rss.xml": {
     "consecutive_failures": 0,
@@ -317,142 +318,143 @@
     "last_failure": "2026-05-08T17:00:14.930162"
   },
   "https://0xsammy.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:49.285115"
+    "last_failure": "2026-12-03T17:35:52.517164"
   },
   "https://rootsofprogress.org/feed.xml": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://themacrocompass.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:05.430474"
+    "last_failure": "2026-12-03T17:35:24.055929"
   },
   "https://gmi.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:24.656034"
+    "last_failure": "2026-12-03T17:35:49.806745"
   },
   "https://simulacra.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:33.885906"
+    "last_failure": "2026-12-03T17:35:31.870475"
   },
   "https://obviously.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:07.845152"
+    "last_failure": "2026-12-03T17:35:09.728599"
   },
   "https://ribbonfarm.com/feed/": {
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:21.590004"
+    "last_failure": "2026-12-03T17:34:58.047462"
   },
   "https://secretorum.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:49.664613"
+    "last_failure": "2026-12-03T17:35:44.690413"
   },
   "https://minutes.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:38.033631"
+    "last_failure": "2026-12-03T17:35:50.513245"
   },
   "https://antirez.com/rss": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://netinterest.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:20.475383"
+    "last_failure": "2026-12-03T17:34:53.485949"
   },
   "https://epsilontheory.com/feed/": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:36.777885"
+    "last_failure": "2026-12-03T17:35:26.799281"
   },
   "https://research.paradigm.xyz/feed.xml": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:44.123665"
+    "last_failure": "2026-12-03T17:35:20.369137"
   },
   "https://nathanlebenz.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:32.000366"
+    "last_failure": "2026-12-03T17:35:10.786357"
   },
   "https://medicimusings.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:29.040076"
+    "last_failure": "2026-12-03T17:34:59.340170"
   },
   "https://theconvivialsociety.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:33.509764"
+    "last_failure": "2026-12-03T17:35:45.052997"
   },
   "https://thediff.co/feed": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://last-conformer.net/feed": {
-    "consecutive_failures": 0,
-    "warned": false
+    "consecutive_failures": 1,
+    "warned": false,
+    "last_failure": "2026-12-03T17:34:53.134503"
   },
   "https://benkuhn.net/index.xml": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://intrinsicperspective.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:05.840914"
+    "last_failure": "2026-12-03T17:34:56.737133"
   },
   "https://aeon.co/feed": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://lt3000.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:02.020758"
+    "last_failure": "2026-12-03T17:35:23.705949"
   },
   "https://visserlabs.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:09.356844"
+    "last_failure": "2026-12-03T17:35:02.921129"
   },
   "https://danwang.co/feed/": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://interconnects.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:10.723125"
+    "last_failure": "2026-12-03T17:35:16.205844"
   },
   "https://fidenza.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:52.280891"
+    "last_failure": "2026-12-03T17:35:50.160342"
   },
   "https://catherineshannon.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:38.787863"
+    "last_failure": "2026-12-03T17:34:53.847013"
   },
   "https://thedefiedge.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:45.761416"
+    "last_failure": "2026-12-03T17:35:10.431335"
   },
   "https://theknower.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:20.096885"
+    "last_failure": "2026-12-03T17:35:04.505265"
   },
   "https://paragraph.com/@polynya/feed": {
     "consecutive_failures": 0,
@@ -463,14 +465,14 @@
     "warned": false
   },
   "https://maltliquidity.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:04.177110"
+    "last_failure": "2026-12-03T17:35:43.305374"
   },
   "https://cryptohayes.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:50.059485"
+    "last_failure": "2026-12-03T17:34:55.091373"
   },
   "https://www.slowboring.com/feed": {
     "consecutive_failures": 0,
@@ -493,43 +495,43 @@
     "warned": false
   },
   "https://mapiswater.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:23.869572"
+    "last_failure": "2026-12-03T17:35:25.824650"
   },
   "https://piratewires.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:17.431803"
+    "last_failure": "2026-12-03T17:34:55.706141"
   },
   "https://uncommoncore.co/feed/": {
-    "consecutive_failures": 14,
+    "consecutive_failures": 15,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:09.810058"
+    "last_failure": "2026-12-03T17:35:15.851358"
   },
   "https://importai.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:58.385414"
+    "last_failure": "2026-12-03T17:35:33.944098"
   },
   "https://cdixon.org/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:07.442823"
+    "last_failure": "2026-12-03T17:35:06.078549"
   },
   "https://nadia.xyz/feed.xml": {
     "consecutive_failures": 0,
     "warned": false
   },
   "https://apewoodx.substack.com/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:41:11.128660"
+    "last_failure": "2026-12-03T17:35:40.869638"
   },
   "https://worksinprogress.co/feed": {
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "warned": true,
-    "last_failure": "2026-08-26T16:40:35.545130"
+    "last_failure": "2026-12-03T17:35:46.080736"
   },
   "https://autotranslucence.com/feed/": {
     "consecutive_failures": 0,
